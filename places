@@ -1,0 +1,21 @@
+;;; -*- coding: utf-8; mode: lisp-data -*-
+(("c:/Users/" (dired-filename . "c:/Users/aPodo"))
+ ("c:/Users/aPodo/" (dired-filename . "c:/Users/aPodo/AppData"))
+ ("c:/Users/aPodo/AppData/"
+  (dired-filename . "c:/Users/aPodo/AppData/Roaming"))
+ ("c:/Users/aPodo/AppData/Roaming/"
+  (dired-filename . "c:/Users/aPodo/AppData/Roaming/.emacs.d"))
+ ("c:/Users/aPodo/AppData/Roaming/.emacs.d/"
+  (dired-filename . "c:/Users/aPodo/AppData/Roaming/.emacs.d/init.el"))
+ ("c:/Users/aPodo/AppData/Roaming/.emacs.d/init.el" . 2051)
+ ("c:/Users/aPodo/scoop/apps/emacs/current/"
+  (dired-filename . "c:/Users/aPodo/scoop/apps/emacs/current/bin"))
+ ("c:/Users/aPodo/scoop/apps/emacs/"
+  (dired-filename . "c:/Users/aPodo/scoop/apps/emacs/current"))
+ ("c:/Users/aPodo/scoop/apps/"
+  (dired-filename . "c:/Users/aPodo/scoop/apps/emacs"))
+ ("c:/Users/aPodo/scoop/"
+  (dired-filename . "c:/Users/aPodo/scoop/apps"))
+ ("c:/Users/aPodo/AppData/Roaming/.emacs.d/elpa/"
+  (dired-filename
+   . "c:/Users/aPodo/AppData/Roaming/.emacs.d/elpa/annalist-20240501.1201")))
